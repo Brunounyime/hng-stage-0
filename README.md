@@ -45,7 +45,9 @@ js/
 - Update profile info, hobbies, dislikes, or social links in [`index.html`](index.html).
 - Change styles in [`css/style.css`](css/style.css).
 - Replace default avatar in [`assets/_DSC0109 (1).jpg`](<assets/_DSC0109%20(1).jpg>).
-
+  
+## Live Url
+https://hng-profile-kard.netlify.app/
 ---
 
 Feel free to modify and extend this project!
